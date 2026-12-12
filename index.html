@@ -871,6 +871,18 @@
             .product-card.reverse { grid-template-columns: 1fr; }
         }
 
+        .product-grid { max-width: 1100px; margin: 2.5rem auto 0; display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+        .product-grid .product-card { margin: 0; display: flex; flex-direction: column; align-items: stretch; gap: 0; padding: 2.2rem; }
+        .product-grid .product-actions { margin-top: auto; }
+        .badge-logo { width: 56px; height: 56px; border-radius: 14px; display: grid; place-items: center; font-weight: 800; flex-shrink: 0; letter-spacing: .5px; }
+        .badge-cbl { background: radial-gradient(circle at 30% 30%, #1b2a6b, #070b1f); border: 1px solid rgba(0,229,255,.35); font-size: 1rem; }
+        .badge-cbl span { background: linear-gradient(90deg, #00e5ff, #ff2bd6); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        .badge-mint { background: #3EE8A5; color: #0B0D10; font-size: 1.6rem; position: relative; overflow: hidden; }
+        .badge-mint::after { content: ""; position: absolute; left: 30%; bottom: -2px; width: 8px; height: 14px; background: #e5484d; border-radius: 4px 4px 6px 6px; box-shadow: 14px -4px 0 -1px #e5484d; }
+        @media (max-width: 900px) {
+            .product-grid { grid-template-columns: 1fr; gap: 2rem; }
+        }
+
         /* Responsive */
         @media (max-width: 768px) {
             .hero h1 {
@@ -1355,6 +1367,49 @@
                 </div>
                 <div class="product-media">
                     <a class="product-shot" href="https://votune.space" target="_blank" rel="noopener"><img src="https://votune.space/opengraph-image.png" alt="Votune preview" loading="lazy"></a>
+                </div>
+            </div>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-head">
+                        <div class="badge-logo badge-cbl" aria-hidden="true"><span>CBL</span></div>
+                        <div>
+                            <h3>CBL Crypto Hub</h3>
+                            <span class="product-tag">Crypto trading hub</span>
+                        </div>
+                    </div>
+                    <p class="product-lead">Sniff. Swap. Build what's next. Token safety checks, swaps and trading tools for Solana, XRP Ledger and EVM chains in one place.</p>
+                    <ul class="product-points">
+                        <li>Coin Sniffer: contract scans across Solana, XRP Ledger and EVM chains</li>
+                        <li>Swap and cross-chain bridge with wallet connect</li>
+                        <li>Wallet tracker and token radar with safety scores</li>
+                        <li>Bartender trading bot with take-profit and stop-loss</li>
+                    </ul>
+                    <div class="product-actions">
+                        <a href="https://cryptobarlounge.space" target="_blank" rel="noopener" class="cta-button">Open CBL</a>
+                        <a href="https://cryptobarlounge.space" target="_blank" rel="noopener" class="product-link">cryptobarlounge.space →</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-head">
+                        <div class="badge-logo badge-mint" aria-hidden="true">M</div>
+                        <div>
+                            <h3>MintMelt</h3>
+                            <span class="product-tag">BNB Chain launchpad</span>
+                        </div>
+                    </div>
+                    <p class="product-lead">Mint coins whole. Melt the jeets on the curve. Zero-code BEP-20 launches with bonding curves that graduate to PancakeSwap.</p>
+                    <ul class="product-points">
+                        <li>Bonding-curve launches that graduate to PancakeSwap V2</li>
+                        <li>Token factory with optional tax, anti-whale and anti-bot modules</li>
+                        <li>On-chain logo updates and LP / token locking</li>
+                        <li>Creators earn 0.3% of trade volume plus a 0.2 BNB graduation bonus</li>
+                    </ul>
+                    <div class="product-actions">
+                        <a href="https://mintmelt.fun" target="_blank" rel="noopener" class="cta-button">Launch a token</a>
+                        <a href="https://mintmelt.fun" target="_blank" rel="noopener" class="product-link">mintmelt.fun →</a>
+                    </div>
                 </div>
             </div>
         </div>
