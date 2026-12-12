@@ -831,6 +831,37 @@
             font-size: 0.95rem;
         }
 
+        /* Products */
+        .product-card {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1.15fr;
+            gap: 3rem;
+            align-items: center;
+            background: rgba(30, 211, 181, 0.03);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 2.5rem;
+        }
+        .product-head { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.2rem; }
+        .product-head img { width: 56px; height: 56px; border-radius: 14px; }
+        .product-head h3 { font-size: 1.8rem; color: var(--text); font-weight: 700; line-height: 1.1; }
+        .product-tag { display: inline-block; font-size: 0.75rem; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase; color: var(--cta); margin-top: 0.2rem; }
+        .product-lead { color: var(--text); font-size: 1.05rem; line-height: 1.7; margin-bottom: 1.2rem; }
+        .product-points { list-style: none; margin-bottom: 1.8rem; }
+        .product-points li { color: var(--text-muted); padding: 0.35rem 0 0.35rem 1.6rem; position: relative; line-height: 1.6; }
+        .product-points li::before { content: "✓"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
+        .product-actions { display: flex; gap: 1rem; flex-wrap: wrap; align-items: center; }
+        .product-actions .cta-button { margin: 0; }
+        .product-link { color: var(--accent); text-decoration: none; font-weight: 600; }
+        .product-link:hover { color: var(--accent-hover); }
+        .product-video { width: 100%; aspect-ratio: 16 / 9; display: block; border-radius: 6px; border: 1px solid var(--border); background: #0a1630; box-shadow: 0 20px 50px rgba(0,0,0,.35); }
+        @media (max-width: 900px) {
+            .product-card { grid-template-columns: 1fr; padding: 1.5rem; gap: 2rem; }
+            .product-media { order: -1; }
+        }
+
         /* Responsive */
         @media (max-width: 768px) {
             .hero h1 {
@@ -1004,6 +1035,7 @@
                 <ul class="nav-links">
                     <li><a href="#services" onclick="closeMenu()">Services</a></li>
                     <li><a href="#work" onclick="closeMenu()">Work</a></li>
+                    <li><a href="#products" onclick="closeMenu()">Products</a></li>
                     <li><a href="#process" onclick="closeMenu()">Process</a></li>
                     <li><a href="#maintenance" onclick="closeMenu()">Support</a></li>
                     <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
@@ -1254,6 +1286,41 @@
 
                 <div class="work-note">
                     <p>Projects delivered under NDA.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products">
+        <div class="grid-bg"></div>
+        <div class="container">
+            <h2>Our Products</h2>
+            <p class="section-subtitle">Software we build and run ourselves</p>
+
+            <div class="product-card">
+                <div class="product-info">
+                    <div class="product-head">
+                        <img src="responsa-logo.png" alt="Responsa logo">
+                        <div>
+                            <h3>Responsa</h3>
+                            <span class="product-tag">AI email assistant</span>
+                        </div>
+                    </div>
+                    <p class="product-lead">Answers client emails in the owner's voice, around the clock. Simple questions are answered automatically; quotes are drafted from the business's real prices and sent after one tap.</p>
+                    <ul class="product-points">
+                        <li>Works with Gmail, Outlook / Microsoft 365 and any IMAP mailbox</li>
+                        <li>Learns the owner's writing style and only quotes real prices</li>
+                        <li>One-tap approvals on Telegram, WhatsApp or the web</li>
+                        <li>Replies in the client's language · dashboard in 8 languages</li>
+                    </ul>
+                    <div class="product-actions">
+                        <a href="https://www.responsa.space" target="_blank" rel="noopener" class="cta-button">Try Responsa</a>
+                        <a href="https://www.responsa.space" target="_blank" rel="noopener" class="product-link">www.responsa.space →</a>
+                    </div>
+                </div>
+                <div class="product-media">
+                    <video class="product-video" src="https://www.responsa.space/responsa-promo.mp4" poster="https://www.responsa.space/responsa-promo-poster.jpg" controls playsinline preload="none"></video>
                 </div>
             </div>
         </div>
