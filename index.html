@@ -862,6 +862,15 @@
             .product-media { order: -1; }
         }
 
+        .product-card + .product-card { margin-top: 2.5rem; }
+        .product-card.reverse { grid-template-columns: 1.15fr 1fr; }
+        .product-card.reverse .product-media { order: -1; }
+        .product-shot { display: block; border-radius: 6px; overflow: hidden; border: 1px solid var(--border); box-shadow: 0 20px 50px rgba(0,0,0,.35); background: #0a1630; aspect-ratio: 1200 / 630; }
+        .product-shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+        @media (max-width: 900px) {
+            .product-card.reverse { grid-template-columns: 1fr; }
+        }
+
         /* Responsive */
         @media (max-width: 768px) {
             .hero h1 {
@@ -1321,6 +1330,31 @@
                 </div>
                 <div class="product-media">
                     <video class="product-video" src="https://www.responsa.space/responsa-promo.mp4" poster="https://www.responsa.space/responsa-promo-poster.jpg" controls playsinline preload="none"></video>
+                </div>
+            </div>
+            <div class="product-card reverse">
+                <div class="product-info">
+                    <div class="product-head">
+                        <img src="https://www.votune.space/icon.svg" alt="Votune logo">
+                        <div>
+                            <h3>Votune</h3>
+                            <span class="product-tag">Music community</span>
+                        </div>
+                    </div>
+                    <p class="product-lead">A social platform for new music: swipe through fresh tracks, subscribe to rising artists and vote the weekly charts. Charts are never for sale.</p>
+                    <ul class="product-points">
+                        <li>Swipe new music in a reels-style feed, made for phones</li>
+                        <li>Subscribe to artists and labels, rate and vote on songs</li>
+                        <li>Weekly community charts decided by listeners</li>
+                        <li>Artists upload releases and unlock live listening sessions</li>
+                    </ul>
+                    <div class="product-actions">
+                        <a href="https://votune.space" target="_blank" rel="noopener" class="cta-button">Try Votune</a>
+                        <a href="https://votune.space" target="_blank" rel="noopener" class="product-link">votune.space →</a>
+                    </div>
+                </div>
+                <div class="product-media">
+                    <a class="product-shot" href="https://votune.space" target="_blank" rel="noopener"><img src="https://votune.space/opengraph-image.png" alt="Votune preview" loading="lazy"></a>
                 </div>
             </div>
         </div>
